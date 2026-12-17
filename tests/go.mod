@@ -5,18 +5,18 @@ go 1.27.4
 replace webtyp.com/schedule => ../
 
 require (
-	webtyp.com/ddl v0.0.65
+	webtyp.com/ddl v0.0.66
 	webtyp.com/indexdb v0.7.26
-	webtyp.com/orm v0.12.71
+	webtyp.com/orm v0.12.73
 	webtyp.com/schedule v0.0.2
-	webtyp.com/storage v0.2.9
+	webtyp.com/storage v0.2.14
 	webtyp.com/time v0.6.8
 )
 
 require (
 	webtyp.com/await v0.1.2 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
-	webtyp.com/crud v0.0.49 // indirect
+	webtyp.com/crud v0.0.50 // indirect
 	webtyp.com/definitioncheck v0.0.17 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.22 // indirect
