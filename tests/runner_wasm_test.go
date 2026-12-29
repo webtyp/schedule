@@ -3,7 +3,7 @@ package tests
 import (
 	"testing"
 
-	indexdb "webtyp.com/indexdb/frontend"
+	indexdb "webtyp.com/indexdb"
 	"webtyp.com/orm"
 	"webtyp.com/schedule"
 	"webtyp.com/time"

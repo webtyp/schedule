@@ -6,9 +6,9 @@ replace webtyp.com/schedule => ../
 
 require (
 	webtyp.com/ddl v0.0.69
-	webtyp.com/indexdb v0.7.28
+	webtyp.com/indexdb v0.7.31
 	webtyp.com/orm v0.12.87
-	webtyp.com/schedule v0.0.4
+	webtyp.com/schedule v0.0.5
 	webtyp.com/storage v0.2.17
 	webtyp.com/time v0.6.10
 )
