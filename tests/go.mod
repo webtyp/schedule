@@ -8,7 +8,7 @@ require (
 	webtyp.com/ddl v0.0.72
 	webtyp.com/indexdb v0.7.36
 	webtyp.com/orm v0.13.4
-	webtyp.com/schedule v0.0.5
+	webtyp.com/schedule v0.0.6
 	webtyp.com/storage v0.3.2
 	webtyp.com/time v0.7.3
 )
