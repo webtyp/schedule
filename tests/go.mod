@@ -6,7 +6,7 @@ replace webtyp.com/schedule => ../
 
 require (
 	webtyp.com/ddl v0.0.70
-	webtyp.com/indexdb v0.7.34
+	webtyp.com/indexdb v0.7.35
 	webtyp.com/orm v0.12.88
 	webtyp.com/schedule v0.0.5
 	webtyp.com/storage v0.2.18
@@ -14,9 +14,9 @@ require (
 )
 
 require (
-	webtyp.com/await v0.1.4 // indirect
+	webtyp.com/await v0.1.5 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
-	webtyp.com/context v0.0.23 // indirect
+	webtyp.com/context v0.0.25 // indirect
 	webtyp.com/crud v0.1.1 // indirect
 	webtyp.com/definitioncheck v0.0.22 // indirect
 	webtyp.com/escape v0.1.0 // indirect
