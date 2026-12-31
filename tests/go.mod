@@ -6,7 +6,7 @@ replace webtyp.com/schedule => ../
 
 require (
 	webtyp.com/ddl v0.0.70
-	webtyp.com/indexdb v0.7.35
+	webtyp.com/indexdb v0.7.36
 	webtyp.com/orm v0.12.88
 	webtyp.com/schedule v0.0.5
 	webtyp.com/storage v0.2.18
@@ -26,7 +26,7 @@ require (
 	webtyp.com/fmt v1.0.6 // indirect
 	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/json v0.5.40 // indirect
-	webtyp.com/jsvalue v0.1.29 // indirect
+	webtyp.com/jsvalue v0.1.30 // indirect
 	webtyp.com/model v0.3.0 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/router v0.5.32 // indirect
